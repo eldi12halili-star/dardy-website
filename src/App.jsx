@@ -258,7 +258,7 @@ const ISSUE_ROWS = [
   { label: "Issue", value: "Button has no label. A screen reader just says \"button\".", icon: AlertTriangle },
   { label: "WCAG rule", value: "4.1.2 Name, Role, Value · Level A", icon: ShieldCheck },
   { label: "Who it blocks", value: "Blind shoppers using a screen reader", icon: Eye },
-  { label: "Status", value: "Fixed and re-tested with VoiceOver", icon: CheckCircle2, done: true },
+  { label: "Status", value: "Fixed and re-tested with a screen reader", icon: CheckCircle2, done: true },
 ];
 
 function Hero() {
@@ -317,7 +317,7 @@ function Hero() {
 
           <Reveal delay={320}>
             <p className="mt-11 text-[12.5px] tracking-wide uppercase" style={{ fontFamily: sans, color: C.muted }}>
-              WCAG 2.2 AA &nbsp;·&nbsp; Manual testing &nbsp;·&nbsp; Tested on iPhone
+              WCAG 2.2 AA &nbsp;·&nbsp; Manual testing &nbsp;·&nbsp; Tested with a screen reader
             </p>
           </Reveal>
         </div>
@@ -466,7 +466,7 @@ function WhyNow() {
           ))}
         </div>
         <p className="mt-6 text-[12px] text-center" style={{ fontFamily: sans, color: C.muted }}>
-          Sources: AccessibilityChecker 2025 lawsuit report; WebAbility overlay lawsuit analysis.
+          Sources: Seyfarth Shaw ADA Title III report (2025); WebAbility overlay lawsuit analysis.
         </p>
       </div>
     </section>
@@ -479,7 +479,7 @@ function WhyNow() {
 const METHODOLOGY = [
   { title: "Automated scan", desc: "We scan your whole store with axe-core against WCAG 2.0, 2.1 and 2.2 A and AA, plus WAVE on the key pages. This finds the obvious errors fast.", icon: ScanSearch },
   { title: "Keyboard test", desc: "Using only Tab, Enter, Space, Escape and arrow keys, we find a product, pick a size, add it to the cart and reach checkout. We note every place focus disappears, gets stuck or jumps.", icon: Keyboard },
-  { title: "Screen reader test on a real phone", desc: "The same task with VoiceOver on iPhone and NVDA on desktop. Most of your traffic is mobile, so we test your checkout the way a blind shopper actually uses it.", icon: Smartphone },
+  { title: "Screen reader test", desc: "The same task with a screen reader. We go through your checkout the way a blind shopper uses it.", icon: Smartphone },
   { title: "Visual check", desc: "Color contrast, 200% zoom, and visible focus on every interactive element.", icon: Eye },
   { title: "Snapshot report", desc: "Every issue with its page, WCAG rule, who it blocks, a screenshot, a risk level and how to fix it. Repeats are grouped, so 38 images with no alt text is one line, not 38.", icon: FileText },
   { title: "Fixes in your theme code", desc: "We fix the issues on a copy of your live theme, in order of risk. You review the preview. Nothing goes live until you approve it.", icon: Wrench },
@@ -555,7 +555,7 @@ const PLANS = [
     items: [
       "Automated scan of your full store",
       "Manual test of 5 key pages: home, collection, product, cart, checkout",
-      "Keyboard and screen reader testing, including iPhone VoiceOver",
+      "Keyboard and screen reader testing",
       "PDF report: each issue, WCAG rule, screenshot, risk and fix",
       "20-minute call to walk through it",
     ],
